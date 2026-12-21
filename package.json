@@ -13,7 +13,7 @@
   "devDependencies": {
     "@types/node": "24",
     "@vercel/ncc": "^0.45.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@sigstore/verify": "4.1.2"
